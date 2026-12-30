@@ -26,7 +26,7 @@ Analisar comentários de vídeos é uma etapa recorrente no trabalho de marketin
 
 Este produto de dados simplifica esse processo com IA: cole o link de qualquer vídeo do YouTube e obtenha em segundos uma leitura estruturada do que a audiência está dizendo, sentindo e esperando — liberando o analista para se dedicar à interpretação e à tomada de decisão.
 
-> Desenvolvido por um analista de dados com quase 8 anos de experiência no Nubank, atuando na interseção entre Marketing Analytics, Growth e CX — incluindo a estruturação de fluxos de social listening com IA generativa que reduziram em 40% o tempo de análise.
+> Desenvolvido por um analista de dados com 8 anos de experiência no Nubank, atuando na interseção entre Marketing Analytics, Growth e CX — incluindo a estruturação de fluxos de social listening com IA generativa que reduziram em 40% o tempo de análise.
 
 ---
 
@@ -67,7 +67,7 @@ Relatório completo disponível em PDF (dashboard visual) e CSV (tabela com todo
 **Gabriel Teixeira**
 Data Analyst | Marketing & Growth Analytics | IA Aplicada a Dados
 
-Quase 8 anos de experiência no Nubank na interseção entre Marketing Analytics, Growth e CX. Especialista em mensuração de campanhas, análise de funil, social listening e construção de dashboards executivos. Aplica IA generativa em fluxos de análise qualitativa e categorização de dados não estruturados — com impactos como +108% de crescimento em views no Instagram (438M → 914M) e 40% de redução no tempo de análise de social listening.
+8 anos de experiência no Nubank na interseção entre Marketing Analytics, Growth e CX. Especialista em mensuração de campanhas, análise de funil, social listening e construção de dashboards executivos. Aplica IA generativa em fluxos de análise qualitativa e categorização de dados não estruturados — com impactos como +108% de crescimento em views no Instagram (438M → 914M) e 40% de redução no tempo de análise de social listening.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gt-oliveira/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/gteixeira0)
